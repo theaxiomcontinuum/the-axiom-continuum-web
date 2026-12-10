@@ -1,5 +1,8 @@
 # The Stranger in Every Photograph
 
+> **Historical context (December 9, 2026):** This document preserves the original TAC 2.0 development and publication record. DoorQuests became the independent entertainment destination on October 16, 2026. References below to canonical HTML, live URLs, indexing and Founder review describe this historical TAC baseline, not current DoorQuests release status. See the [historical story inventory](../README.md) for context. This document may contain spoilers.
+
+
 **The Axiom Continuum · Daily Door #24**  
 **Genre:** Psychological / supernatural mystery · interactive photographic investigation  
 **Setting:** Lough Carra, County Mayo, Ireland · October 2026, with photographic scenes spanning 1931–2027  
